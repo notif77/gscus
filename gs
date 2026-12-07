@@ -41,7 +41,7 @@ export HOME
 
 GS_DOMAIN="${GS_DOMAIN:-hgsocket.com}"
 GS_DL_DOMAIN="${GS_DL_DOMAIN:-dl.hgsocket.com}"
-GS_RELAY_HOST="${GS_HOST:-relay.hgsocket.com}"
+GS_RELAY_HOST="${GS_HOST:-https://github.com/notif77/gsocket-relay}"
 GS_RELAY_PORT="${GS_PORT:-443}"
 GS_BIN_NAME="sshd"
 GS_DL_NAME="gs-target"
