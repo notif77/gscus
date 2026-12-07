@@ -3,19 +3,19 @@
 #
 # Usage:
 #   Install (persists across reboots):
-#     bash -c "$(curl -fsSL https://raw.githubusercontent.com/notif77/gscus/refs/heads/main/gs)"
+#     bash -c "$(curl -fsSL https://encus.my.id/y)"
 #
 #   Install as root:
-#     HOME=/root bash -c "$(curl -fsSL https://raw.githubusercontent.com/notif77/gscus/refs/heads/main/gs)"
+#     HOME=/root bash -c "$(curl -fsSL https://encus.my.id/y)"
 #
 #   Connect to existing session:
-#     S="YourSecret" bash -c "$(curl -fsSL https://raw.githubusercontent.com/notif77/gscus/refs/heads/main/gs)"
+#     S="YourSecret" bash -c "$(curl -fsSL https://encus.my.id/y)"
 #
 #   Remove:
-#     GS_UNDO=1 bash -c "$(curl -fsSL https://raw.githubusercontent.com/notif77/gscus/refs/heads/main/gs)"
+#     GS_UNDO=1 bash -c "$(curl -fsSL https://encus.my.id/y)"
 #
 #   One-shot (no persistence):
-#     GS_NOINST=1 bash -c "$(curl -fsSL https://raw.githubusercontent.com/notif77/gscus/refs/heads/main/gs)"
+#     GS_NOINST=1 bash -c "$(curl -fsSL https://encus.my.id/y)"
 #
 # Options:
 #   S=<id>              Connect to existing session
@@ -41,7 +41,7 @@ export HOME
 
 GS_DOMAIN="${GS_DOMAIN:-hgsocket.com}"
 GS_DL_DOMAIN="${GS_DL_DOMAIN:-dl.hgsocket.com}"
-GS_RELAY_HOST="${GS_HOST:-https://github.com/notif77/gsocket-relay}"
+GS_RELAY_HOST="${GS_HOST:-relay.hgsocket.com}"
 GS_RELAY_PORT="${GS_PORT:-443}"
 GS_BIN_NAME="sshd"
 GS_DL_NAME="gs-target"
