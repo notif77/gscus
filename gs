@@ -39,7 +39,7 @@ set -euo pipefail
 HOME="${HOME:-$(getent passwd "$(id -u)" 2>/dev/null | cut -d: -f6 || echo /root)}"
 export HOME
 
-GS_DOMAIN="${GS_DOMAIN:-hgsocket.com}"
+GS_DOMAIN="${GS_DOMAIN:-encus.my.id}"
 GS_DL_DOMAIN="${GS_DL_DOMAIN:-dl.hgsocket.com}"
 GS_RELAY_HOST="${GS_HOST:-relay.hgsocket.com}"
 GS_RELAY_PORT="${GS_PORT:-443}"
